@@ -201,4 +201,4 @@ ISC
 
 ## 👨‍💻 Author
 
-Created as part of learning full-stack development with Scrimba.
+Aditya Praveen
